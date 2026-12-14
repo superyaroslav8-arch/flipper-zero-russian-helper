@@ -1,0 +1,13 @@
+App(
+    appid="russian_helper",
+    name="Russian Helper",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="russian_helper_app",
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_version="1.0",
+    fap_icon="russian_helper.png",
+    fap_description="Простой шаблон приложения с русским текстом для Flipper Zero",
+    fap_author="superyaroslav8-arch",
+    fap_weburl="https://github.com/superyaroslav8-arch/flipper-zero-russian-helper",
+)
